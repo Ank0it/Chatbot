@@ -9,9 +9,12 @@ from dotenv import load_dotenv
 # Load environment variables
 load_dotenv()
 
+os.environ["GOOGLE_API_KEY"] = os.getenv("GOOGLE_API_KEY")
+os.environ["LANGCHAIN_TRACING_V2"] = "true"
+os.environ["LANGCHAIN_API_KEY"] = os.getenv("LANGCHAIN_API_KEY")
 ## Streamlit framework
 st.title("Simple Chatbot with Langchain and Google Gemini")
-input_text=st.text_input("Khojo jo khojna hai:")
+input_text=st.text_input("Search your question:")
 
 ## Google Gemini LLM - Try gemini-pro
 llm=ChatGoogleGenerativeAI(
