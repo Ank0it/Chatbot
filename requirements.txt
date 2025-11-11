@@ -1,0 +1,10 @@
+langchain-google-genai
+langchain-core
+python-dotenv
+streamlit
+langchain-community
+google-generativeai
+langserve
+fastapi
+uvicorn
+## nothing more to add
